@@ -11,4 +11,4 @@ prometheus-client==0.20.0
 asyncio-throttle==1.0.2
 tenacity==8.5.0
 rich==13.9.4
-typer==0.12.5
+typer==0.29.1
