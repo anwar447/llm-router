@@ -1,0 +1,137 @@
+# providers.yaml - كل مزودي الخدمة ونماذجهم مع الأولويات
+# -------------------------------------------------------------
+# يُرجى نسخ هذا الملف إلى providers.real.yaml وإضافة مفاتيحك الفعلية
+
+openai:
+  api_key_env: OPENAI_API_KEY
+  base_url: https://api.openai.com/v1
+  models:
+    - "gpt-4o-mini"
+    - "gpt-4o"
+    - "gpt-4-turbo"
+    - "gpt-3.5-turbo"
+  priority_level: 1
+  rate_limit_per_min: 60
+  timeout_sec: 30
+  cost_per_1k_tokens: 0.00015
+
+anthropic:
+  api_key_env: ANTHROPIC_API_KEY
+  base_url: https://api.anthropic.com/v1
+  models:
+    - "claude-3-5-sonnet-20240620"
+    - "claude-3-5-haiku-20240307"
+    - "claude-3-opus-20240227"
+  priority_level: 1
+  rate_limit_per_min: 60
+  timeout_sec: 30
+  cost_per_1k_tokens: 0.003
+
+google:
+  api_key_env: GOOGLE_API_KEY
+  base_url: https://generativelanguage.googleapis.com/v1beta
+  models:
+    - "gemini-1.5-flash"
+    - "gemini-1.5-pro"
+    - "gemini-1.0-pro"
+  priority_level: 1
+  rate_limit_per_min: 60
+  timeout_sec: 30
+  cost_per_1k_tokens: 0.000125
+
+deepseek:
+  api_key_env: DEEPSEEK_API_KEY
+  base_url: https://api.deepseek.com/v1
+  models:
+    - "deepseek-reasoner"
+    - "deepseek-coder"
+    - "deepseek-chat"
+  priority_level: 2
+  rate_limit_per_min: 60
+  timeout_sec: 30
+  cost_per_1k_tokens: 0.0002
+
+groq:
+  api_key_env: GROQ_API_KEY
+  base_url: https://api.groq.com/openai/v1
+  models:
+    - "mixtral-8x7b-32768"
+    - "llama3-groq-70b-8192"
+    - "gemma2-9b-it"
+  priority_level: 3
+  rate_limit_per_min: 60
+  timeout_sec: 15
+  cost_per_1k_tokens: 0.0005
+
+openrouter:
+  api_key_env: OPENROUTER_API_KEY
+  base_url: https://openrouter.ai/api/v1
+  models:
+    - "anthropic/claude-3.5-sonnet"
+    - "openai/gpt-4o-mini"
+    - "google/gemini-1.5-flash"
+    - "deepseek/deepseek-coder-v2"
+  priority_level: 3
+  rate_limit_per_min: 60
+  timeout_sec: 30
+  cost_per_1k_tokens: varies
+
+qwen:
+  api_key_env: QWEN_API_KEY
+  base_url: https://dashscope.aliyuncs.com/compatible/v1
+  models:
+    - "qwen-turbo"
+    - "qwen-plus"
+    - "qwen-max"
+  priority_level: 2
+  rate_limit_per_min: 60
+  timeout_sec: 30
+  cost_per_1k_tokens: 0.0008
+
+moonshot:
+  api_key_env: MOONSHOT_API_KEY
+  base_url: https://api.moonshot.ai/v1
+  models:
+    - "kimi-k2-1v1"
+    - "kimi-qwq-32b"
+  priority_level: 2
+  rate_limit_per_min: 60
+  timeout_sec: 30
+  cost_per_1k_tokens: 0.001
+
+ollama:
+  api_key_env: ""  # لا يحتاج API Key
+  base_url: http://127.0.0.1:11434
+  models:
+    - "qwen2.5-coder:32b"
+    - "qwen2.5:32b"
+    - "qwen3:1.7b"
+    - "mistral:v0.3"
+    - "gemma2:9b"
+  priority_level: 4
+  rate_limit_per_min: -1  # لا نهائي (محلي)
+  timeout_sec: 60
+  cost_per_1k_tokens: 0.0  # مجاني محلياً
+
+lm_studio:
+  api_key_env: ""  # لا يحتاج API Key
+  base_url: http://127.0.0.1:1234
+  models:
+    - "qwen2.5-coder:32b"
+    - "qwen2.5:32b"
+    - "qwen3:1.7b"
+  priority_level: 4
+  rate_limit_per_min: -1  # لا نهائي (محلي)
+  timeout_sec: 60
+  cost_per_1k_tokens: 0.0  # مجاني محلياً
+
+server_ollama:
+  api_key_env: ""  # لا يحتاج API Key
+  base_url: http://192.168.1.31:11434
+  models:
+    - "qwen2.5-coder:32b"
+    - "qwen2.5:32b"
+  priority_level: 4
+  rate_limit_per_min: -1  # لا نهائي (محلي)
+  timeout_sec: 60
+  cost_per_1k_tokens: 0.0  # مجاني محلياً

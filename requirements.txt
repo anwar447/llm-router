@@ -1,0 +1,14 @@
+# LLM Router Dependencies
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+httpx==0.28.1
+pydantic==2.10.0
+pydantic-settings==2.6.1
+python-dotenv==1.0.1
+pyyaml==6.0.1
+structlog==25.1.0
+prometheus-client==0.20.0
+asyncio-throttle==1.0.2
+tenacity==8.5.0
+rich==13.9.4
+typer==0.12.5
